@@ -6,7 +6,7 @@
 
   vars:
     forecast_text: "No forecast available."
-    serve_dir: /var/www/weather-forecast
+    serve_dir: ~/weather-forecast
     serve_port: 8888
 
   tasks:
